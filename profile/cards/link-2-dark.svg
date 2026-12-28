@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="305" height="82" viewBox="0 0 305 82" role="img" aria-label="Telegram">
+  <title>Telegram</title>
+  <style><![CDATA[
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAQ8ABAAAAAACAwAAAPgAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVF4AZBEICoRkhBMLFAABNgIkAxQEIAWEPgcgDAcbkQbILgdsYyZcDwZqaFKesbGxHOOTPWLzKZeN579f1s593ZN+DyEGFRUSFYNaj1DYXTsKhAIjYig/wqwwGJF+Xq96f8bJykgy5AoZ5wbKnqrb9kSWLsVyqzMJbPcr2k08DjjjMFBIqPK/vwz+7fZWWt9WZCe4DucT9T8AMuyWKkz8N/294z+m0GptwCjDLtrb1sQuizYWSAZj2pjgD1sgXRZYlyXUODfoE+wg+nPeiWAOKCVGYmIigma/HOiaXGsFkR7+Awiak8pwHp5N2jQbgDhQmdTXU7QaPrWYigBusNVZgaYgAIoZaRh/6PoC8AMOi/Q/7yHdn6gpAPTqPwF1kvMcOIwvYqqwHRfHcZ67PSwCnh3ah+LFSWkEOlHZDICgQ6XPC6C+AGq7NisA+QVQ6Bz7gj/LcxfYLAEXh1nRnNz8It8B9r33X2GPnXbYYkOI1In8Xzx6ZuVWoGEJohrqma8qJEBND+BZWH5c/Ok0nN+yQesfLX2MZh+OZ21jS08O9uQJvkxQLW3XkoeDy54g1BYTVhetYqZmarsz06q5VeHGkY8/fDiGZq9eFWx4hGhNQ+gJVg5j2NK3VkvMyUJDH8VGqV3NLGjFZrktG85nVhw3jAbD7tkHr5MXqmI0Wq1bS2yp21T8D60mNFuXU/+7+RV3gt85ZB/W6uxDA0fbm291NJIV1KhIHrUMTflp6+JhJv5dz7isTU6Y+pv0h2sbq+vm4FyS080tk/0biZYJ7CVX1QmCHmydAEh7W744RkVS1lhOlZKErK+XlJG5fHhdzKeqnBVyZE+K6zHIJAN0YJKdpP0DErhDT1wiM9KlHh0wlZR09Mv6mL5WsqOzT0IwBEhYMBWl5bL6t1fMyf1FgwWnzEANA5X0pI5fVdco6TtQVV5XWtXSoSP2WvYV3czJnivar9xXPJeTc358ZAiOYSY1hxjRjmqHXL6JwtFMsk/a1UnIiEkACOoK71q/fX0qvueriNv9BqzfP7gVgPXndz/97FTdwtw/GCsQvku4nj6QrxoCiPxFqacwqh1pwLA8lCAQzLxE5A0C9fM6hcECrvQzfOHHIoz9XgrLRkth56q1wt55LuHIXlrB2FlFSmFup7C30VK4yVy7582A4b4gP1qACovmw7Ab4sRw82CpObEoETRGQJROUEBQLTMntxk+tIhBThFRzNOrCjSp06RRo3mogOsrcBmMlG5qlO7g7ZveAzZLBIUsEinRmqqvobH+OZBnkIKUZxpFBM3jZGc6izSD5REUUYqpcPl9rJCoLvXquTFYHjNs6tgF+dUH6Le+3EIlLmna/zQBUf/B/jveCgAAAA==) format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAQoABAAAAAACAAAAAPOAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAZBEICoRkhAoLFAABNgIkAxQEIAWERgcgDAcbfgZRVE6Wk/1MMLbZsTbEvaaGC6mn0nAcHSGdG4f/xcN//vXfPnXvU9UXHImciZR2r8m6B8qYMRZzMwX0f2vt7x0iJjurOodYtVDcklimZBqPDP9gt7cd+REceGSRBkFtgaWYSPtdVtj673/OxttNsI8TGc1wb3Tfll1elN2aQCS9aNx54bgCSSeYaOLUWLsTA/lsvYhAL0CShA6hS5cQyEaJQ6xd3zcGXmr4fxDIpsjgGPk05CrCGgTAnHl1Opie00Fq5Q1gCyuO40piJUj08PjhL968ALxkHGv88987VP/ErHGIBz5/nzQlfYRx3IXQLWEQByZx3HhBwAQu7Ugh+gqDuKmEFP0AAgmiMz1HOgjSdyChwiBOgUHc7AT6CeLEOGMQFk9lVQtVqu2rnu6uzg4BFoT4f33x6nMHABmv4Q9ADQjJx6JU3aPLiDy2T99pQ0pHjt5yva/1XjTfLyWar+XWK8Py+++X9rtSjjyz8c7+9vsRufWcxqun5khUourQye/SS+PN0n55ZHnnnSPRfCu33uDARpT2ixEHlkktZapC2swo+0uNWofbb4eRVjq9N1uhytG7bjxfitJRlGnNtyfXFpRhmWDKVfPR3HpYneOt3DSXt3qu9O35F6/7B7943n/Pvgaa7huWJ+ndwqy6/OzRgTWv/tXZRRYzE65VMqymfrozeb68pTy3dTvjJy2zD/K8O/jyKrJ5r7mK5Ms72rnK4+nRzJq1ypw6ed2/Y20stC2heq6iYrM6/Jew/yZc5xxkZBNc7FPrQE/rGGUimYycMVjqU6xD2MwYVUkytLGoq5Qs7SoqqiwjyyqhUTGUmz9U/vVs5mclpCTcmVCWwfWEEwWV2XlFnfVDKd9iwdzS2t7ma3/X3j9yK3LILaPODt8/ajNy6DWky/F5g5i4Y9p/s4FpVkVZN40tv1Q0f1P5QQAIpCX1NQ8duedE36W/elXVF/DxWw8ewccfvfHTn0tLTHdX/6BTAsGXiNLBEfpXpgXeN4p00IwCVTp0iVVmAQj0uEO3x3TO366SULRUou7Bc6GEMMofJH28B5WljqA2iwYdRhhjOs2Qwwp6GQOdug2BvnrJv1g/PthNp0I03TBEIaK10CkYk1gingDrwcJaWBCRxtZPp9HlG8HiuSgQywSWxSbSaZKUKFCiWPH6MIlzJZkrZkqtHi1qTx+sjX9ibyudYZX1RuWuTlGo/jiIMEnSnc8ZYtFJWDQsSTMXTKCzZq2YRYBhBluNQoV4otGKXSgFaDpVoRMkNO5769mcPHH/owQInU/F/771LQA=) format('woff2');}
+    svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .bg { fill: #140A0B; stroke: #2E1A1C; stroke-width: 1.5; }
+    .title { fill: #FBF3EC; font-size: 20px; font-weight: 700; }
+    .text { fill: #FBF3EC; font-size: 15px; font-weight: 400; }
+    .muted { fill: #A98F8B; font-size: 14px; font-weight: 400; }
+    .accent { fill: #E1141A; }
+    
+    .lnk-inner { transform-box: fill-box; transform-origin: center; }
+    @media (prefers-reduced-motion: no-preference) {
+      .lnk-inner { animation: lnkPop 11s cubic-bezier(0.22, 1, 0.36, 1) infinite both; animation-delay: 0.31s; }
+    }
+    @keyframes lnkPop {
+      0%, 2% { opacity: 0; transform: scale(0.86); }
+      10%, 82% { opacity: 1; transform: scale(1); }
+      90%, 100% { opacity: 0; transform: scale(0.86); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .sweep-bar, .n-noise { opacity: 0 !important; }
+    }
+  ]]></style>
+  <rect class="bg" x="1" y="1" width="303" height="80" rx="16"/>
+  
+  <g class="lnk-inner">
+    <g transform="translate(89, 29)"><svg viewBox="0 0 24 24" width="24" height="24" fill="#FF5A5E"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></g>
+    <text x="125" y="48" fill="#FBF3EC" font-size="19" font-weight="700">Telegram</text>
+  </g>
+  
+</svg>

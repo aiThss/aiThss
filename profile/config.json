@@ -1,0 +1,137 @@
+{
+  "username": "aiThss",
+  "headerName": "AITHS",
+  "role": "Full-stack Engineer building web, Android & Rust tools",
+  "location": "Ha Noi, Viet Nam",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "build: animated square-grid GitHub profile & local-first apps",
+      "date": "today"
+    },
+    {
+      "message": "learn: Rust desktop engineering & AI agent workflows",
+      "date": "this week"
+    },
+    {
+      "message": "ship: Check IN Love, Tui Nho & aiths-manager",
+      "date": "last month"
+    },
+    {
+      "message": "init: joined GitHub",
+      "date": "2021"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "Vite", "icon": "siVite" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "Rust", "icon": "siRust" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "Tailwind", "icon": "siTailwindcss" },
+    { "name": "Cloudflare", "icon": "siCloudflare" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Capacitor", "icon": "siCapacitor" },
+    { "name": "Android", "icon": "siAndroid" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "Gemini AI", "icon": "siGooglegemini" }
+  ],
+  "projects": [
+    {
+      "name": "check-in-love",
+      "url": "https://github.com/aiThss/check-in-love",
+      "description": "Private space for couples with photo check-ins, dating map and real-time chat.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["React", "Cloudflare", "PWA"]
+    },
+    {
+      "name": "new-finance",
+      "url": "https://github.com/aiThss/new-finance",
+      "description": "Local-first personal finance tracker for web and Android with full offline privacy.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["Vite", "Capacitor", "Android"]
+    },
+    {
+      "name": "aiths-manager",
+      "url": "https://github.com/aiThss/aiths-manager",
+      "description": "Fast native file manager for Windows x64 built on Rust and Arke.",
+      "language": "Rust",
+      "languageColor": "#DEA584",
+      "tags": ["Rust", "Windows x64", "Desktop"]
+    },
+    {
+      "name": "Learn-eng",
+      "url": "https://github.com/aiThss/Learn-eng",
+      "description": "Smart A0-to-B1 English learning roadmap powered by Gemini AI.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["Gemini AI", "PWA", "APK"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Website",
+      "url": "https://danhthai.id.vn",
+      "icon": "globe"
+    },
+    {
+      "label": "Telegram",
+      "url": "https://t.me/aithss",
+      "icon": "siTelegram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/aiThss",
+      "icon": "siGithub"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:duongdanh245@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "tileBg": "#F4E8E1",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": [
+        "#F1E2DD",
+        "#F8D2CC",
+        "#F5B0A8",
+        "#F08A80",
+        "#E64A48",
+        "#E1141A",
+        "#B00E13",
+        "#80090D"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "tileBg": "#1C0F11",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": [
+        "#24100F",
+        "#420A0E",
+        "#660D12",
+        "#901117",
+        "#BC141A",
+        "#E1141A",
+        "#F65A5E",
+        "#FFA8A8"
+      ]
+    }
+  }
+}

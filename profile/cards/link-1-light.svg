@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="305" height="82" viewBox="0 0 305 82" role="img" aria-label="Website">
+  <title>Website</title>
+  <style><![CDATA[
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAARcABAAAAAACJAAAAQCAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVF4AXBEICoUYhCsLGAABNgIkAywEIAWEPgcgDAcb8QbILgZj90KJSUQYlEmpze1pqzbk43w+HnrW/ndndp8i6o1DIok3PP2EWDR7vyGaiJSiWl2Shobv/+hVf6BkjYy1cCYrDsjsoVIJsSldNCu1h1rdvktVTan8hwXI/8Ky/ztVM5Z48jEioRiH7oXSbj3snjamFagGYywKVQtYwGKpXpE12W4K5KBf10UCPQEhNEVIYgO3jYwvoSyYXrQCWwkVuBBnM6Fux7aHyDzUIFaZFzBA/pZqitLYXohkgY0EsnSQG6tLsV1f5jrKLTXyWK4DsLybHl2giwmApCVXhw+0bB6AOzAWWZz+36H4GwoMKOc/74OcTD3CWAwhNCUGomEi6u5EkqQAW3aEspRaYbIWTIWQ0RcAgQIZZZwhbyCXJdEFEPc4cBScbdG9lm4J0FtTqhvLISwmhayAicojqh945YWn7hXyW4Wo6AN6gMFACw+AnxgKDAQgpKyIwJRATGqt6UCQWY1VaBfqe/z8OZw7/7IzMDLN1/ci/icvXrTce/aszRu6skeZhkC71sOqHpJL++jxl6Dzwn51nxLdr5BjL0Dn5Q3kGHGiO55d0HONhqLHvejOC8+NQb16RI+iHb2yh4cZWz3o44doGKF03+qzv0SERMNc5Mk15G7/G9C5arTt7kLnBdLLtVBohB4R7qGdHT/dtmMfKd238R3ehM6NnOXQ3tfZPCat6ZYuC4lO32incHmuunracvNAp9l2WBoVtiwYUXThsMgkhIXW5NrseFNDyn3kfkU50NQ0Zp4jLJFc4LU/kisuDeLExIMJnBjsn5gaezA2MQXyFh7UG/zjDyYMvqAenx3mmwjZjTg+OWr4u97NniRXxSYhHn3vUXwK72bA6hXfLjPTd64GHY0BM692we3FFTLjkID/a28OXa1enp2e9636RSuBuRdu13/pZP13Ee/ChznUWb26MLsYtIchuXh5YYp4an761P30xHxCjI88MIP8CHetu8fM5Zp7uteAOhkYqGv3CWe2YTXIGTROZyaQc+i/vtlbA7Uj/5q04ju83/pwd/7Rxu9fg5U8S7RT1CUIvo87110I/053AIo80iPXgTsg20mvko10k/3PBPgCgR7OarqgzueyQqKHYwpRtnDDzwnCSCeQensEhbnuQGmmONQMtyjVTceTBT0NhlJvj6CPntr/VF9AsEJBTkjeHFJIVkqEQ0xKQhJpXgzJpCwkJa9iSUFegZJZTMK6rJAyu5iyipSCPIyOio6Wlt6FeQpYNUUXDZtnMkx67aJ5iZWEgqLzyjbquto0FcZYN2SsBZ3xqnIXS4uJ0EZw60gqT0HZI0yC5xtCKqoYoqaWkEJKWhemElGQo5bQrtpenxRNrq2KDgjZV6J6+kkA) format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAARoABAAAAAACIQAAAQNAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAXBEICoUYhCcLGAABNgIkAywEIAWERgcgDAcb4wZRVFGiyX4mZHOi6xSyai1p2CziN2uqlwreDyEYS3P3BKoAJCsrgVxZ1ZOv8HUVqsYQbxMajZiaJJ//Ouvvq+AkVW1Uk6hIFQ6YzLj6zA7QVtyTK+mTIRrefbFlHAbmI1z/A6TD/p/L6Y0lOD8e+L0o42hOvTRa28YUyWCsTb3A0ig9zDRxaXTbzRD1xiiBowSagBCqQgEhjq8bEIMst3YPQ6YI/72BAWFRI2o1u5zTAj/E7mAXi/5ayhcUxhmvNEHGAWjR49hIWYrm4mKOU1dJyIsaB2wlo+MIhakHkhpXO/zFmwN4x3L2v/8/hsIfks0iV+8Z5BT1EoyQCKEq0YHCBOpcq3MScHycifgjdBArCBkBAAIJUaauQh4C+QuQKKCDSKCD2Dpoq0plI8YoqOk5v1BFHGq40w7ab4+tEa4SYvKz/UEDdIEavoDf6AEdAELK/15+HxGIgynhflE0nRPsw8wyE7sOHcKeI0eip3Ii8vHT9OTuw4ejdh48GDHOCU9JBg1awmCYSfc8YxaeAO7HowuPCPE8pIX7gPvBCD21kx4jNVC/D+r6LO9WNPP48dSIXmMMYUQ08aUYTGTjmF2XmJQbxHO9dHSmnqDMtiP07ss0LVyE+1LJyJMncD+mfYWnZInBekkwoCk3w8AoXCeeG8zCNbivTnW+MGX9F8AmBAcV1AdU/acv+4+tHwiiAtmAzP+MvS+EEm9QYyEhjYVBlV5Mypv7upuuxuiXvVy5W7Qm9urfopOGlDZu23x4wSpj/lixUDyWnzdeJBSNI1veqi0pn28QGoA+DbS2aEpvrhxKq1xWllltXO7bumw4uDmuYrq0dGVF6BuCbvvNphO2+LOn7QiT1c2kFbfGr4z8ITU791F8rPtok3zGZ6yjs0c7rE6dNg+ImlemnElKzbLExUSNtMo53+nurn7TuAG6vvGxnoBttm17Vu15ZHsUUFy03YYsT+r5hITzqfbHoFIhASAFHaTG0gDQDVC5oiDrHgKAKhV/Wfft9Zx/9W8ykegTALx6eHw3OPzl/Z//qvbGU1tF/zKCsgTBS/Hn4QDzn6kJwg01chyTEg1Ae9BWeTfahGZ9E/ATQcMlmWvSbY4rSDRcEImiHDwHBYQB7yC1fYWCJbuhaIEFSvoMi2VzMiUEmoZAiqou8EdT/RcLAI1tPDOORQcnjomeUiOeicoYNT0tHadOak6N7Dh6Fg49eBa8HIPUtFxMOHaj1Owc9HgWrEK5ChUoWO5juSbWtqClVOnUqOrwykr9B5Y24VktZX9ihFUoP1BYww1U3cCVe/az4xmoKS3t2cDFSYdnN2m/dDpOTlYOlfLk0dIPquyikEuJZ5bnAH2z3ucGM4i4uv1XKwQh/T7e9RNvAQAA) format('woff2');}
+    svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .bg { fill: #FBF3EC; stroke: #EAD3CC; stroke-width: 1.5; }
+    .title { fill: #1E0B0C; font-size: 20px; font-weight: 700; }
+    .text { fill: #1E0B0C; font-size: 15px; font-weight: 400; }
+    .muted { fill: #7A5E5A; font-size: 14px; font-weight: 400; }
+    .accent { fill: #E1141A; }
+    
+    .lnk-inner { transform-box: fill-box; transform-origin: center; }
+    @media (prefers-reduced-motion: no-preference) {
+      .lnk-inner { animation: lnkPop 11s cubic-bezier(0.22, 1, 0.36, 1) infinite both; animation-delay: 0.15s; }
+    }
+    @keyframes lnkPop {
+      0%, 2% { opacity: 0; transform: scale(0.86); }
+      10%, 82% { opacity: 1; transform: scale(1); }
+      90%, 100% { opacity: 0; transform: scale(0.86); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .sweep-bar, .n-noise { opacity: 0 !important; }
+    }
+  ]]></style>
+  <rect class="bg" x="1" y="1" width="303" height="80" rx="16"/>
+  
+  <g class="lnk-inner">
+    <g transform="translate(95, 29)"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#E1141A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5a14.5 14.5 0 0 1 0 19a14.5 14.5 0 0 1 0-19"/></svg></g>
+    <text x="131" y="48" fill="#1E0B0C" font-size="19" font-weight="700">Website</text>
+  </g>
+  
+</svg>
